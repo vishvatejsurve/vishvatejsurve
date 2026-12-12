@@ -1,15 +1,13 @@
-<p align="center"><img src="./system.svg" width="100%" alt="Vishvatej Surve, full-stack developer. React and Spring Boot powering LinkSnap, PulseWatch, ServePay, Smart Logistics and WareFlow (in progress)."></p>
+<p><img src="./row-top.svg" width="100%" align="top" alt="Vishvatej Surve, full-stack developer"><br><a href="https://github.com/vishvatejsurve/linksnap"><img src="./row-linksnap.svg" width="100%" align="top" alt="LinkSnap"></a><br><a href="https://github.com/vishvatejsurve/pulsewatch"><img src="./row-pulsewatch.svg" width="100%" align="top" alt="PulseWatch"></a><br><a href="https://github.com/vishvatejsurve/servepay-marketplace-backend"><img src="./row-servepay.svg" width="100%" align="top" alt="ServePay"></a><br><a href="https://github.com/vishvatejsurve/smart-logistics-backend"><img src="./row-logistics.svg" width="100%" align="top" alt="Smart Logistics"></a><br><a href="https://github.com/vishvatejsurve/wareflow"><img src="./row-wareflow.svg" width="100%" align="top" alt="WareFlow"></a></p>
+
+## 👨‍💻 About me
+
+I'm a full-stack developer from Pune and a 2026 Computer Engineering graduate. I build web applications with **Spring Boot** and **React**, and I care about APIs that are secure, reliable and easy to use.
+
+Right now I'm building **WareFlow**, an inventory management backend, and I'm keen to learn native mobile development.
 
 <p align="center">
 <a href="https://linksnap-frontend-o0zh.onrender.com"><b>▶ Try LinkSnap live</b></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/vishvatejsurve/linksnap">LinkSnap</a> ·
-<a href="https://github.com/vishvatejsurve/pulsewatch">PulseWatch</a> ·
-<a href="https://github.com/vishvatejsurve/servepay-marketplace-backend">ServePay</a> ·
-<a href="https://github.com/vishvatejsurve/smart-logistics-backend">Smart Logistics</a> ·
-<a href="https://github.com/vishvatejsurve/wareflow">WareFlow 🚧</a>
 </p>
 
 <p align="center">
@@ -28,7 +26,8 @@ GET /vishvatej HTTP/1.1
 }
 ```
 
+## 🤝 Connect with me
+
 <p align="center">
-<a href="https://www.linkedin.com/in/vishvatej-surve-4136a1252">LinkedIn</a> ·
-<a href="mailto:vishvatejsurve93@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/vishvatej-surve-4136a1252"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
 </p>
