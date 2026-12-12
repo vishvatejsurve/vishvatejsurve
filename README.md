@@ -55,21 +55,9 @@
 <p><img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/Spring%20Security-2E7D32?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"> <img src="https://img.shields.io/badge/JWT-D63AFF?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"> <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white" alt="Razorpay"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"></p>
 </td>
 <td width="50%" valign="top">
-<h3>🚚 <a href="https://github.com/vishvatejsurve/smart-logistics-backend">Smart Logistics</a></h3>
-<p>Delivery management that assigns the driver with the lowest ETA.</p>
-<p><img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/JWT-D63AFF?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/Haversine-E67E22?style=flat-square" alt="Haversine"></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <h3>📦 <a href="https://github.com/vishvatejsurve/wareflow">WareFlow</a></h3>
 <p>🚧 <i>In progress:</i> inventory backend with stock history and partial order receiving.</p>
 <p><img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="JPA"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white" alt="Flyway"></p>
-</td>
-<td width="50%" valign="top">
-<h3>🔐 <a href="https://github.com/vishvatejsurve/springboot-jwt-authentication">JWT Auth</a></h3>
-<p>A small example of login and secured endpoints.</p>
-<p><img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/Spring%20Security-2E7D32?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"> <img src="https://img.shields.io/badge/JWT-D63AFF?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"></p>
 </td>
 </tr>
 </table>
